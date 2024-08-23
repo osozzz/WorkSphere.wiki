@@ -78,15 +78,18 @@ Scrum es uno de los marcos ágiles más utilizados y efectivos para proyectos de
 
 ### Recolección de Información
 
-#### Sesión # XXX
-- **Fecha:** XXX
-- **Descripción de la Técnica Usada:**
-- **Evidencias de Realización de la Sesión:**
-- **Participantes de la Sesión:**
-- **Temas Tratados:**
-- **Conflictos Presentados:**
-- **Conclusiones de la Sesión:**
-- **Información Recopilada:**
+### Sesión # 001 - Fecha: 09/08/2024
+
+| **Elemento**                         | **Descripción**                                                                                                                                          |
+|--------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Descripción de la técnica usada**  | Scrum Meeting: Se utilizó una reunión de planificación de sprint (Sprint Planning) para definir las tareas y objetivos del sprint.                        |
+| **Evidencias de realización de la sesión** | Minutas de la reunión, capturas de pantalla del backlog de Github con las historias priorizadas, lista de asistentes.                                   |
+| **Participantes de la sesión**       | Todos                                                                                                                                                    |
+| **Temas tratados**                   | Definición del alcance del sprint, priorización de historias de usuario, estimación de puntos de historia, asignación de tareas.                          |
+| **Conflictos presentados**           | Diferencias en la estimación de puntos de historia entre los desarrolladores. Se resolvió mediante una discusión facilitada por el Scrum Master.           |
+| **Conclusiones de la sesión**        | Sprint planificado con 5 historias de usuario acordadas. Se acordó realizar una reunión adicional para refinar el backlog a mitad de sprint.              |
+| **Información recopilada**           | Historias de usuario priorizadas, lista de tareas asignadas, acuerdo sobre la definición de hecho (DoD) para las historias de este sprint.               |
+
 
 ### Exploración de Antecedentes y Aplicaciones Similares
 
@@ -128,7 +131,28 @@ Scrum es uno de los marcos ágiles más utilizados y efectivos para proyectos de
 
 ### Backlog de Producto
 
+### GitHub
+- [WorkSphere - GitHub Repository](https://github.com/osozzz/WorkSphere)
+
+![image](https://github.com/user-attachments/assets/31468014-eb7a-4902-9a69-89311a5ac5c3)
+
+
+### Azure
+
+![image](https://github.com/user-attachments/assets/f18537c3-c8d8-4bea-8f58-9cee715cef0c)
+
+
 ## Sprint Backlog
+
+### GitHub
+- [WorkSphere - GitHub Repository](https://github.com/osozzz/WorkSphere)
+
+![image](https://github.com/user-attachments/assets/2b18537d-5566-4eb9-9f83-5999fab278f5)
+
+
+### Azure
+
+![image](https://github.com/user-attachments/assets/c53a8f06-b3fc-490c-99c7-994b7567d358)
 
 ## Prototipos Iniciales
 
