@@ -160,9 +160,3 @@ Scrum es uno de los marcos ágiles más utilizados y efectivos para proyectos de
 
 ![image](https://github.com/user-attachments/assets/7d91e547-36ab-4840-88e6-2fd95fa9a417)
 
----
-
-**Desarrollo de WorkSphere**  
-**Equipo de trabajo:** Esteban Salazar, Juan Pablo Betancourt, Samuel Santamaria, Alejandro Osorno  
-
-**Universidad EAFIT – Ingeniería de Sistemas**
