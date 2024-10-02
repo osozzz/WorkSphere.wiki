@@ -7,9 +7,9 @@
 ---
 
 💡 **Quick Links**  
-- [Project Repository](https://github.com/dcmendoza/Click-and-Cake)  
-- [Issues](https://github.com/dcmendoza/Click-and-Cake/issues)  
-- [Pull Requests](https://github.com/dcmendoza/Click-and-Cake/pulls)
+- [Project Repository](https://github.com/osozzz/WorkSphere)  
+- [Issues](https://github.com/osozzz/WorkSphere/issues)  
+- [Backlog](https://github.com/users/osozzz/projects/4)
 
 ---
 
