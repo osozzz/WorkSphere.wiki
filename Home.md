@@ -12,5 +12,5 @@ WorkSphere is a web platform designed to centralize and personalize event inform
 - Alejandro Osorno
 
 ## Navigation
-1. [Deliverable 1](./Deliverable 1)
-2. [Deliverable 2](./Deliverable 2)
+1. [Deliverable 1](./Deliverable_1)
+2. [Deliverable 2](./Deliverable_2)
